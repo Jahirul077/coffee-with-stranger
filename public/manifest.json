@@ -1,0 +1,18 @@
+{
+  "name": "Coffee with Stranger",
+  "short_name": "CoffeeStranger",
+  "description": "No chat. Just coffee. Discover nearby strangers with 10-12 photo profiles, adjust your radius, match, and share live locations safely.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#2C1A12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
